@@ -1,0 +1,9 @@
+opencv-python>=4.5
+mediapipe>=0.10.0
+numpy>=1.23
+pandas>=1.5
+scikit-learn>=1.2
+tensorflow>=2.13          # train.py (PC); trên Pi có thể chỉ cài tflite-runtime
+matplotlib>=3.6
+# Trên Raspberry Pi 4:
+#   pip install tflite-runtime picamera2 RPi.GPIO
